@@ -57,7 +57,7 @@ Several `private` `final` [`static`][static] variables are then defined:
 They are `static` because they don't need to differ between object instantiations, so they can belong to the class itself.
 
 In a [static block][static-block], the [`IntStream.range()`][range] method is called to iterate an index from `0` up to but including the length of the array of letters.
-In a [`forEach()`][foreach] method, each index value is passed into a [lambda][lambda] which calls the [`chars{}`][chars] method on each string at the index of the letters array.
+In a [`forEach()`][foreach] method, each index value is passed into a [lambda][lambda] which calls the [`chars()`][chars] method on each string at the index of the letters array.
 In another `forEach`, each letter is passed into a lambda that adds the letter and its corresponding score to the `HashMap`.
 This works because the groups of letters and their scores are at the same index in their respective arrays.
 
